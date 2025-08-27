@@ -1,0 +1,36 @@
+/* Default Light Mode */
+body {
+  background-color: #ffffff;
+  color: #000000;
+  font-family: Arial, sans-serif;
+  transition: all 0.3s ease-in-out;
+  text-align: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+#darkBtn {
+  background-color: #121212;
+  color: white;
+}
+
+#lightBtn {
+  background-color: #f0f0f0;
+  color: black;
+}
